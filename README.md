@@ -1,0 +1,2 @@
+# Yoga_7i_2in1_GDN_MS_300x250
+Yoga_7i_2in1_GDN_MS_300x250
